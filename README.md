@@ -43,7 +43,7 @@ Grâce à l'intégration de l'API OpenWeatherMap, CielZen fournit des données m
 
 1. **Cloner le repository**
 ```bash
-git clone https://github.com/votre-utilisateur/CielZen.git
+git clone https://github.com/ZOSSOU20/CielZen.git
 cd CielZen
 ```
 
